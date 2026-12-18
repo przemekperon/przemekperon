@@ -1,8 +1,8 @@
 # Hi, I'm Przemek
 
-I'm a PHP and Go developer from Poland. I build API integrations and SDKs for shipping, payments, e-commerce and accounting.
+I'm a PHP and Go developer from Poland. I build systems, API integrations and SDKs for e-commerce, shipping, payments, accounting and social communities.
 
-I work with PHP (Laravel), Go, MySQL/PostgreSQL and Docker. I like small libraries that are easy to use, with tests and clear docs.
+I work with PHP (Laravel), Go (Fiber/Gin), Dart (Flutter), MySQL/PostgreSQL/Redis and Docker. I like simple solutions that are easy to use, with tests and clear docs.
 
 I'm open to remote B2B work.
 
@@ -14,7 +14,7 @@ I'm open to remote B2B work.
 - [gmail-spam-cleaner](https://github.com/przemekperon/gmail-spam-cleaner) - Python CLI that finds and removes newsletters from Gmail.
 - [mastodon-it-lists](https://github.com/przemekperon/mastodon-it-lists) - Lists of IT accounts to follow on Mastodon.
 
-I also maintain PHP and Go SDKs in [sonnenglas](https://github.com/sonnenglas) and [spamtroll](https://github.com/spamtroll).
+I also maintain some PHP and Go SDKs in [sonnenglas](https://github.com/sonnenglas) and [spamtroll](https://github.com/spamtroll).
 
 ## Contact
 
